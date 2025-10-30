@@ -28,7 +28,7 @@
 
 ## 🌍 Portfolio & Resume
 
-<p align="center">
+<p>
 <a href="https://mohammedaabidshaikh.netlify.app/"><img src="https://img.icons8.com/?size=100&id=pG3JrDo46yfb&format=png&color=000000" width="55" /></a>
 <a href="https://drive.google.com/file/d/1PJpgzaYYFsrnnSu1OjDTgpptBVgELJUG/view?usp=drive_link"><img src="https://img.icons8.com/?size=100&id=qwXFU93OjFCK&format=png&color=000000" width="55" /></a>
 <a href="https://github.com/Mohammed-Aabid-Shaikh"><img src="https://img.icons8.com/?size=100&id=vjqZo0sZlesU&format=png&color=000000" width="55" /></a>
@@ -131,21 +131,10 @@ Design → Code → Debug → Deploy → Repeat ♻️
 ### 🌐 Connect With Me
 
 <p>
-
-<a href="mailto:shaikhmohammadaabid@gmail.com">
-<img src="https://img.icons8.com/fluency/48/gmail-new.png" width="45" height="45" style="margin: 10px; transition: 0.3s; filter: drop-shadow(0 0 5px #ff4b4b);" onmouseover="this.style.transform='scale(1.2)'; this.style.filter='drop-shadow(0 0 10px #ff4b4b)';" onmouseout="this.style.transform='scale(1)'; this.style.filter='drop-shadow(0 0 5px #ff4b4b)';"/>
-</a>
-
-<a href="https://wa.me/919313517106" target="_blank">
-<img src="https://img.icons8.com/color/48/whatsapp--v1.png" width="45" height="45" style="margin: 10px; transition: 0.3s; filter: drop-shadow(0 0 5px #25D366);" onmouseover="this.style.transform='scale(1.2)'; this.style.filter='drop-shadow(0 0 10px #25D366)';" onmouseout="this.style.transform='scale(1)'; this.style.filter='drop-shadow(0 0 5px #25D366)';"/>
-</a>
-
-<a href="https://www.linkedin.com/in/mohammed-aabid-shaikh" target="_blank">
-<img src="https://img.icons8.com/fluency/48/linkedin.png" width="45" height="45" style="margin: 10px; transition: 0.3s; filter: drop-shadow(0 0 5px #0077b5);" onmouseover="this.style.transform='scale(1.2)'; this.style.filter='drop-shadow(0 0 10px #0077b5)';" onmouseout="this.style.transform='scale(1)'; this.style.filter='drop-shadow(0 0 5px #0077b5)';"/>
-</a>
-
+<a href="https://wa.me/919313517106" target="_blank"><img src="https://img.icons8.com/?size=100&id=DUEq8l5qTqBE&format=png&color=000000" width="55" /></a>
+<a href="mailto:shaikhmohammadaabid@gmail.com" target="_blank"><img src="https://img.icons8.com/?size=100&id=P7UIlhbpWzZm&format=png&color=000000" width="55" /></a>
+<a href="https://www.linkedin.com/in/mohammed-aabid-shaikh" target="_blank"><img src="https://img.icons8.com/?size=100&id=MR3dZdlA53te&format=png&color=000000" width="55" /></a>
 </p>
-
 
 ---
 
