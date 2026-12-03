@@ -1,5 +1,5 @@
 <!-- ===================== HEADER ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api type=waving&color=0:0f2027,50:0f766e,100:1abc9c&height=230&section=header&text=Mohammed%20Aabid%20Shaikh&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20for%20Web%2C%20Mobile%20%26%20Beyond&descSize=18&descAlignY=57" alt="Mohammed Aabid Shaikh" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0f766e,100:1abc9c&height=230&section=header&text=Mohammed%20Aabid%20Shaikh&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20for%20Web%2C%20Mobile%20and%20Beyond&descSize=18&descAlignY=57" alt="Mohammed Aabid Shaikh" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=1ABC9C&center=true&vCenter=true&width=650&height=50&lines=Full+Stack+Developer;Django+%7C+Laravel+%7C+React;Android+App+Developer+%7C+Kotlin;UI%2FUX+Designer;Cloud+%7C+APIs+%7C+DevOps;Let's+Build+Something+Epic+%F0%9F%94%A5" alt="Typing introduction" />
