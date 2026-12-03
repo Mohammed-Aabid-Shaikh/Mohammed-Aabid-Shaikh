@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://mohammedaabidshaikh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://drive.google.com/file/d/1PJpgzaYYFsrnnSu1OjDTgpptBVgELJUG/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-1f6feb?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1lwR8Py-vr3BshCdXtBB-eq1J6hJME1ij/view"><img src="https://img.shields.io/badge/Resume-1f6feb?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/mohammed-aabid-shaikh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:shaikhmohammadaabid@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
